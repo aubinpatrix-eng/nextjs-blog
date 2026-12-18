@@ -146,6 +146,7 @@ function Analysis() {
     about: href("/qui-suis-je"),
     metcon: localPath("/blog/metcon-x-explique"),
     endurance: href("/calculateur-endurance-zone-athx"),
+    rank: href("/estimateur-classement-athx"),
     workouts: localPath("/workouts-athx-2027"),
     categories: localPath("/categories-athx"),
     paris: localPath("/preparation-athx-paris"),
@@ -161,7 +162,7 @@ function Analysis() {
           win. Among women, the heaviest Strength zone total (326 kg) finishes <strong>33rd</strong> overall, because it is
           76th in endurance. Among men, it&apos;s even clearer: the best strength total (520 kg) finishes{" "}
           <strong>157th</strong>, and the best endurance score <strong>13th</strong>. The winners are in the top 15 of all
-          three zones.
+          three zones. To see where you would have finished, try the <Link href={l.rank}>ATHX rank estimator</Link>.
         </p>
         <h3>Strength makes the difference… as long as you hold the rest</h3>
         <p>
@@ -239,7 +240,8 @@ function Analysis() {
         <strong>33<sup>e</sup></strong> au général, car elle est 76<sup>e</sup> en endurance. Chez les hommes, c&apos;est encore
         plus net : le meilleur total en force (520 kg) termine <strong>157<sup>e</sup></strong>, et le meilleur en
         endurance <strong>13<sup>e</sup></strong>. Les vainqueurs, eux, sont dans le top 15 des
-        trois zones.
+        trois zones. Pour savoir où vous vous seriez classé, essayez l&apos;
+        <Link href={l.rank}>estimateur de classement ATHX</Link>.
       </p>
       <h3>La force fait la différence… à condition de tenir le reste</h3>
       <p>

@@ -40,6 +40,7 @@ export function sitemapEntries(): SitemapEntry[] {
     { paths: both("/calculateur-1rm") },
     { paths: both("/calculateur-endurance-zone-athx") },
     { paths: both("/scores-athx") },
+    { paths: both("/estimateur-classement-athx") },
     { paths: both("/qui-suis-je") },
     { paths: both("/blog"), lastModified: lastPost },
     ...Object.keys(TAG_SLUGS).map((tag) => ({ paths: both(`/blog/categorie/${tag}`), lastModified: lastPost })),

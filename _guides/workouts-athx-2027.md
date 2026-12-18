@@ -45,7 +45,7 @@ En 2026, on testait un 1RM développé strict, un 3RM squat et un 5RM soulevé d
 
 L'enchaînement course et rameur disparaît. En 2027, on court une **distance fixe (3 km en ATHX et Pro, 2,4 km en Lite)**, puis on accumule **le maximum de mètres au SkiErg** dans le temps restant, avec une limite de 24 minutes. La gestion d'allure et la transition deviennent décisives.
 
-Pour situer votre niveau par rapport aux participants de la saison 2026, consultez les [scores ATHX 2026 par palier](/scores-athx).
+Le comparatif complet, avec le Metcon X et les catégories, est dans [ATHX 2027 : tout ce qui change par rapport à 2026](/blog/athx-2026-vs-2027). Pour situer votre niveau par rapport aux participants de la saison 2026, consultez les [scores ATHX 2026 par palier](/scores-athx) ou l'[estimateur de classement](/estimateur-classement-athx).
 
 ## Zone par zone
 
@@ -67,6 +67,6 @@ Un circuit de 7 stations en 25 minutes maximum, noté au temps : 20 répétition
 
 ## Comment préparer les workouts 2027
 
-Chaque zone sollicite une qualité différente : il faut donc un programme qui travaille **en parallèle** la force lourde, l'endurance et le conditionnement. Comptez **12 semaines** de préparation spécifique. Les charges changent selon votre catégorie : voir [les catégories ATHX](/categories-athx). Pour la technique de chaque exercice, consultez [les mouvements de l'ATHX](/mouvements-athx), et pour découvrir un exemple concret, la [semaine d'entraînement ATHX gratuite](/semaine-athx-gratuite).
+Chaque zone sollicite une qualité différente : il faut donc un programme qui travaille **en parallèle** la force lourde, l'endurance et le conditionnement. Comptez **12 semaines** de préparation spécifique. Les charges changent selon votre catégorie : voir [les catégories ATHX](/categories-athx). Pour la technique de chaque exercice, consultez [les mouvements de l'ATHX](/mouvements-athx), et pour découvrir un exemple concret, la [semaine d'entraînement ATHX gratuite](/semaine-athx-gratuite). Pour tester le format en conditions réelles avant le jour J, suivez notre protocole pour [simuler un ATHX à l'entraînement](/blog/simuler-athx-entrainement).
 
 Vous visez une étape précise ? Voir la [prépa ATHX Paris](/preparation-athx-paris), l'[ATHX Montpellier](/preparation-athx-montpellier) ou le [programme ATHX Marseille](/preparation-athx-marseille).

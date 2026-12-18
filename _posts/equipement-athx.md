@@ -72,6 +72,7 @@ Dans les deux cas, portez en compétition des chaussures **déjà testées** à 
 - Une couche chaude pour l'échauffement et les zones de récupération
 - Votre ravitaillement et vos bouteilles : voir [que manger pendant la Refuel Zone](/blog/que-manger-refuel-zone)
 - Votre plan écrit : tentatives de force, allures, répartition du Metcon en binôme
+- Votre montre chargée et, si vous en avez une, votre ceinture cardio : voir [quelle montre pour l'ATHX](/blog/quelle-montre-athx)
 - Pièce d'identité et confirmation d'inscription
 
 Préparez votre sac **la veille**, pas le matin. Tout le déroulé des derniers jours est dans [la semaine avant l'ATHX](/blog/semaine-avant-athx).

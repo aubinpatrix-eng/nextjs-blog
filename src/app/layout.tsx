@@ -35,6 +35,7 @@ const COPY = isEn
       oneRm: ["1RM calculator", "Strength zone: 1RM, 2RM, 3RM"],
       endurance: ["Endurance zone calculator", "SkiErg metres after a 3 km run"],
       results: ["ATHX 2026 results", "Scores by level, Paris and Marseille"],
+      rank: ["Rank estimator", "Your place against the 2026 field"],
     }
   : {
       guides: "Guides",
@@ -46,6 +47,7 @@ const COPY = isEn
       oneRm: ["Calculateur 1RM", "Strength zone : 1RM, 2RM, 3RM"],
       endurance: ["Calculateur Endurance zone", "Mètres de SkiErg après 3 km"],
       results: ["Résultats ATHX 2026", "Les scores par niveau, Paris et Marseille"],
+      rank: ["Estimateur de classement", "Votre place face aux participants 2026"],
     };
 
 export function generateMetadata(): Metadata {
@@ -128,6 +130,7 @@ gtag('js',new Date());gtag('config','${GA_ID}');`}
                 { href: href("/calculateur-1rm"), label: COPY.oneRm[0], hint: COPY.oneRm[1] },
                 { href: href("/calculateur-endurance-zone-athx"), label: COPY.endurance[0], hint: COPY.endurance[1] },
                 { href: href("/scores-athx"), label: COPY.results[0], hint: COPY.results[1] },
+                { href: href("/estimateur-classement-athx"), label: COPY.rank[0], hint: COPY.rank[1] },
               ],
             },
           ]}
