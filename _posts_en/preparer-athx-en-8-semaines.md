@@ -17,7 +17,7 @@ faq:
     answer: "No. Suddenly increasing volume is the best way to get injured or arrive exhausted. Keep 4 to 5 sessions a week and focus on format-specific sessions."
 ---
 
-You noticed the ATHX date a bit late, or life got in the way of your preparation? Don't panic. Twelve weeks is ideal, but **eight weeks are enough** to be ready, as long as you make choices. Here's the plan.
+You noticed the ATHX date a bit late, or life got in the way of your preparation? Don't panic. Twelve weeks is ideal, but **eight weeks are enough** to be ready, as long as you make choices. Not sure what timeline suits you? See [how long to prepare for ATHX](/blog/how-long-to-prepare-for-athx). Here's the plan.
 
 ## Eight weeks: what changes
 
