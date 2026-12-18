@@ -1,4 +1,4 @@
-import { ArticleFaq, AuthorBox, KeyTakeaways, TableOfContents } from "@/app/_components/article-blocks";
+import { ArticleFaq, AuthorBox, AuthorByline, KeyTakeaways, TableOfContents } from "@/app/_components/article-blocks";
 import JsonLd from "@/app/_components/json-ld";
 import NewsletterForm from "@/app/_components/newsletter-form";
 import { getChildren, getHub, guidePath, type Guide } from "@/lib/guides";
@@ -140,6 +140,7 @@ export default async function GuideLanding({ guide }: { guide: Guide }) {
             {guide.kicker && <div className="kicker">{guide.kicker}</div>}
             <h1 className="h-hero event-title">{guide.heading || guide.title}</h1>
             <p className="lede">{guide.excerpt}</p>
+            <AuthorByline about={about} updated={guide.updated} />
             <div className="hero-ctas">
               {leadMagnet ? (
                 <>

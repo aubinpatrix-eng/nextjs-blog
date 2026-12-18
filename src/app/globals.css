@@ -364,6 +364,12 @@ footer { padding: 48px 0; }
 .author-name { font-family: var(--ff-display), sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase; text-decoration: none; }
 .author-name:hover { color: var(--signal); }
 .author-box p { color: var(--mute); font-size: 14.5px; margin: 10px 0 14px; }
+.author-cred { display: block; width: fit-content; margin-top: 8px; font-size: 12.5px; font-weight: 600; color: var(--ink); background: var(--signal); padding: 4px 10px; }
+.author-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.author-byline { display: flex; align-items: center; gap: 12px; margin-top: 18px; font-size: 13px; color: var(--mute); }
+.author-byline img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--signal); flex: none; }
+.author-byline > div { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.author-byline a { color: var(--paper); font-weight: 600; text-decoration-color: var(--signal); }
 @media (max-width: 560px) { .author-box { grid-template-columns: 1fr; } .author-box img { width: 96px; height: 96px; } }
 .article-meta a { color: var(--paper); text-decoration-color: var(--signal); }
 
