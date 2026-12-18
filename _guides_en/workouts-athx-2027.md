@@ -46,7 +46,7 @@ In 2026, athletes tested a 1RM strict press, a 3RM squat and a 5RM deadlift. In 
 
 The run and rower combination is gone. In 2027, you run a **fixed distance (3 km in ATHX and Pro, 2.4 km in Lite)**, then rack up **as many SkiErg metres as possible** in the time left, with a 24-minute cap. Pacing and the transition become decisive.
 
-To see where you stand against the 2026 season participants, check the [ATHX 2026 scores by level](/athx-results).
+The full comparison, including Metcon X and the categories, is in [ATHX 2027: everything that changes from 2026](/blog/athx-2026-vs-2027-changes). To see where you stand against the 2026 season participants, check the [ATHX 2026 scores by level](/athx-results) or the [rank estimator](/athx-rank-estimator).
 
 ## Zone by zone
 
