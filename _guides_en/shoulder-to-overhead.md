@@ -1,7 +1,7 @@
 ---
 title: "Shoulder-to-overhead: technique, ATHX standard and how to lift heavier"
 slug: shoulder-to-overhead
-seoTitle: "Shoulder-to-overhead: ATHX technique"
+seoTitle: "Shoulder-to-overhead for ATHX: technique and 1RM"
 heading: Shoulder-to-overhead
 menuLabel: Shoulder-to-overhead
 parent: athx-movements
@@ -47,6 +47,7 @@ The bar starts **resting on the shoulders** (rack position) and must finish **ov
 
 - Strict press: the strength foundation.
 - Push press in sets of 2 to 3 reps between 80 and 90% of 1RM.
+- To move on to the jerk and choose the right technique: [push press, push jerk or split jerk](/blog/push-press-push-jerk-split-jerk).
 - Core work and shoulder and thoracic mobility.
 
 Estimate your max with the [1RM calculator](/1rm-calculator), and find the full progression in [back squat and shoulder-to-overhead: the progression](/blog/squat-shoulder-to-overhead-strength-zone).

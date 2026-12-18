@@ -54,7 +54,7 @@ export function generateMetadata(): Metadata {
   const site = getSite();
   return {
     metadataBase: new URL(site.url),
-    title: { default: `${site.name} — ${site.title}`, template: `%s | ${site.name}` },
+    title: { default: `${site.title} | ${site.name}`, template: `%s | ${site.name}` },
     description: site.description,
     openGraph: { type: "website", locale: OG_LOCALE[LOCALE], alternateLocale: OG_LOCALE[OTHER], siteName: site.name },
     twitter: { card: "summary_large_image" },

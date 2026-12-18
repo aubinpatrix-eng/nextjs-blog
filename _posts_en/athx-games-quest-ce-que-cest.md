@@ -1,6 +1,6 @@
 ---
 title: "What is ATHX Games? The complete guide to the competition"
-seoTitle: "What is ATHX Games? The complete guide"
+seoTitle: "What is ATHX Games? The 2027 format explained"
 slug: what-is-athx-games
 excerpt: "6 zones, 2h30 of effort, 3 categories: origins, the 2027 format, ranking, prices, dates in France. Everything to understand about ATHX Games before you sign up."
 tag: Format
