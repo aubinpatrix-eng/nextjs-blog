@@ -72,6 +72,7 @@ Either way, compete in shoes **you've already tested** in training, on long sess
 - A warm layer for the warm-up and the recovery zones
 - Your food and bottles: see [what to eat in the Refuel zone](/blog/what-to-eat-refuel-zone)
 - Your written plan: strength attempts, paces, Metcon split if you're in a pair
+- Your charged watch and, if you have one, your chest strap: see [which watch for ATHX](/blog/athx-watch-guide)
 - ID and registration confirmation
 
 Pack your bag **the day before**, not in the morning. The full run-down of the final days is in [the week before ATHX](/blog/athx-race-week).

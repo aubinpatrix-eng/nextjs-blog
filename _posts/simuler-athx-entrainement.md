@@ -109,6 +109,8 @@ Préparez une fiche avant la séance, et remplissez-la au fur et à mesure :
 - **Metcon X** : temps à la fin de chaque station, et le total.
 - **Sensations** : difficulté ressentie sur 10 (RPE) à la fin de chaque zone, et ce que vous avez mangé.
 
+Une montre réglée avec une étape par zone fait une partie du travail : voir [quelle montre pour l'ATHX et comment la régler](/blog/quelle-montre-athx).
+
 Ensuite, entrez vos chiffres dans l'[estimateur de classement](/estimateur-classement-athx) pour voir la zone qui vous coûte le plus de places : c'est celle qu'il faut travailler en priorité dans les semaines qui suivent.
 
 ## Quand placer vos simulations

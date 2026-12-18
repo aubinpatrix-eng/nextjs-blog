@@ -109,6 +109,8 @@ Prepare a sheet before the session and fill it in as you go:
 - **Metcon X**: time at the end of each station, and the total.
 - **Feelings**: perceived difficulty out of 10 (RPE) at the end of each zone, and what you ate.
 
+A watch set up with one step per zone does part of the job: see [which watch for ATHX and how to set it up](/blog/athx-watch-guide).
+
 Then enter your numbers in the [rank estimator](/athx-rank-estimator) to see which zone costs you the most places: that's the one to prioritise in the following weeks.
 
 ## When to schedule your simulations
