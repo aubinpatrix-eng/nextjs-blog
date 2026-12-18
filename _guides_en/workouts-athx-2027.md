@@ -68,6 +68,6 @@ A 7-station circuit with a 25-minute cap, scored on time: 20 reps per station in
 
 ## How to prepare for the 2027 workouts
 
-Each zone tests a different quality, so you need a program that trains heavy strength, endurance and conditioning **in parallel**. Allow **12 weeks** of specific preparation. Loads change depending on your category: see [the ATHX categories](/athx-categories). For the technique of each exercise, see [the ATHX movements](/athx-movements), and for a concrete example, the [free ATHX training week](/free-athx-training-week).
+Each zone tests a different quality, so you need a program that trains heavy strength, endurance and conditioning **in parallel**. Allow **12 weeks** of specific preparation. Loads change depending on your category: see [the ATHX categories](/athx-categories). For the technique of each exercise, see [the ATHX movements](/athx-movements), and for a concrete example, the [free ATHX training week](/free-athx-training-week). To test the format in real conditions before race day, follow our protocol to [simulate ATHX in training](/blog/simulate-athx-training).
 
 Aiming for a specific event? See [ATHX Paris training](/athx-paris-training), [ATHX Montpellier](/athx-montpellier-training) or the [ATHX Marseille program](/athx-marseille-training).

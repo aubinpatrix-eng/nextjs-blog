@@ -67,6 +67,6 @@ Un circuit de 7 stations en 25 minutes maximum, noté au temps : 20 répétition
 
 ## Comment préparer les workouts 2027
 
-Chaque zone sollicite une qualité différente : il faut donc un programme qui travaille **en parallèle** la force lourde, l'endurance et le conditionnement. Comptez **12 semaines** de préparation spécifique. Les charges changent selon votre catégorie : voir [les catégories ATHX](/categories-athx). Pour la technique de chaque exercice, consultez [les mouvements de l'ATHX](/mouvements-athx), et pour découvrir un exemple concret, la [semaine d'entraînement ATHX gratuite](/semaine-athx-gratuite).
+Chaque zone sollicite une qualité différente : il faut donc un programme qui travaille **en parallèle** la force lourde, l'endurance et le conditionnement. Comptez **12 semaines** de préparation spécifique. Les charges changent selon votre catégorie : voir [les catégories ATHX](/categories-athx). Pour la technique de chaque exercice, consultez [les mouvements de l'ATHX](/mouvements-athx), et pour découvrir un exemple concret, la [semaine d'entraînement ATHX gratuite](/semaine-athx-gratuite). Pour tester le format en conditions réelles avant le jour J, suivez notre protocole pour [simuler un ATHX à l'entraînement](/blog/simuler-athx-entrainement).
 
 Vous visez une étape précise ? Voir la [prépa ATHX Paris](/preparation-athx-paris), l'[ATHX Montpellier](/preparation-athx-montpellier) ou le [programme ATHX Marseille](/preparation-athx-marseille).

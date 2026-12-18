@@ -50,7 +50,7 @@ Beaucoup d'athlètes s'entraînent avec des intervalles courts et intenses. C'es
 2. **Le tempo course + SkiErg** (1 fois par semaine) : 20 à 30 minutes à allure « confortablement difficile », par exemple 3 × (1 km de course + 4 minutes de SkiErg), 2 minutes de récupération. Vous apprenez à skier avec des jambes et un souffle déjà entamés.
 3. **L'enchaînement** (toutes les 1 à 2 semaines) : une séance de force, suivie directement de 2 à 3 km de course puis de 8 à 12 minutes de SkiErg. C'est la seule façon de reproduire la fatigue réelle de la compétition, où l'endurance arrive juste après la Strength zone.
 
-En fin de préparation, faites **une ou deux simulations complètes** : 3 km de course puis SkiErg jusqu'à 24 minutes, au chrono. Notez votre temps de course, votre distance de ski et la façon dont votre allure au 500 m évolue.
+En fin de préparation, faites **une ou deux [simulations complètes](/blog/simuler-athx-entrainement)** : 3 km de course puis SkiErg jusqu'à 24 minutes, au chrono. Notez votre temps de course, votre distance de ski et la façon dont votre allure au 500 m évolue.
 
 ## Le SkiErg, ça s'apprend
 

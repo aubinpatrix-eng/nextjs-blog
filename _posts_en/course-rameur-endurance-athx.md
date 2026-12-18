@@ -50,7 +50,7 @@ Many athletes train with short, intense intervals. That's useful, but not enough
 2. **Run + SkiErg tempo** (once a week): 20 to 30 minutes at a "comfortably hard" pace, for example 3 × (1 km run + 4 minutes of SkiErg), 2 minutes of rest. You learn to ski with legs and lungs already taxed.
 3. **The combination** (every 1 to 2 weeks): a strength session, followed directly by a 2 to 3 km run then 8 to 12 minutes of SkiErg. It's the only way to reproduce the real fatigue of the competition, where endurance comes right after the Strength zone.
 
-At the end of your preparation, do **one or two full simulations**: a 3 km run then SkiErg up to 24 minutes, against the clock. Note your run time, your ski distance and how your pace per 500 m changes.
+At the end of your preparation, do **one or two [full simulations](/blog/simulate-athx-training)**: a 3 km run then SkiErg up to 24 minutes, against the clock. Note your run time, your ski distance and how your pace per 500 m changes.
 
 ## The SkiErg can be learned
 
