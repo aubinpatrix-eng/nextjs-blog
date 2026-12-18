@@ -46,6 +46,7 @@ La barre part **en appui sur les épaules** (position de rack) et doit finir **a
 
 - Développé strict : la base de force.
 - Push press en séries de 2 à 3 répétitions entre 80 et 90 % du 1RM.
+- Pour passer au jerk et choisir la bonne technique : [push press, push jerk ou split jerk](/blog/push-press-push-jerk-split-jerk).
 - Gainage et mobilité des épaules et de la cage thoracique.
 
 Estimez votre maximum avec le [calculateur 1RM](/calculateur-1rm), et retrouvez la progression complète dans [squat arrière et shoulder-to-overhead : la progression](/blog/squat-developpe-militaire-strength-zone).
