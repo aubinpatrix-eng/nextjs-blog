@@ -29,7 +29,7 @@ const COPY = isEn
         {
           question: "What is the run distance in the ATHX 2027 Endurance zone?",
           answer:
-            "3 km for the ATHX and Pro categories in the individual format. In Lite, the distance is shorter: check it in the official workouts for your event and enter it in the calculator.",
+            "3 km for the ATHX and Pro categories, 2.4 km in Lite. Enter your distance in the calculator.",
         },
         {
           question: "Is it better to run fast or save energy for the SkiErg?",
@@ -66,7 +66,7 @@ const COPY = isEn
         {
           question: "Quelle distance de course à l'Endurance zone ATHX 2027 ?",
           answer:
-            "3 km pour les catégories ATHX et Pro en individuel. En Lite, la distance est réduite : vérifiez-la dans les workouts officiels de votre étape et saisissez-la dans le calculateur.",
+            "3 km pour les catégories ATHX et Pro, 2,4 km en Lite. Saisissez votre distance dans le calculateur.",
         },
         {
           question: "Vaut-il mieux courir vite ou garder des forces pour le SkiErg ?",

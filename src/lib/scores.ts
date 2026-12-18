@@ -1,6 +1,7 @@
 import fs from "fs";
 import { join } from "path";
 import { isEn, LANG_TAG, LOCALE } from "./i18n";
+import { RANK_ZONES, type RankPoint, type RankSet } from "./rank";
 
 // Public ATHX leaderboard rows (no athlete names), transcribed into _data/scores/*.csv.
 // Each row gives, for every scored zone, a (rank, score) pair. Levels such as "top 25 %" are read
@@ -96,4 +97,29 @@ export function formatScore(zone: Zone, value: number | null, exact = false) {
   }
   const seconds = exact ? value : Math.round(value / 5) * 5;
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+}
+
+// Compact data for the rank estimator (client component): zone (rank, score) pairs and the
+// overall (points, rank) pairs, where points = sum of the three zone ranks.
+export function getRankSets(): RankSet[] {
+  return SEASON_2026.map((set) => {
+    const rows = readRows(set.file);
+    const zones = Object.fromEntries(
+      RANK_ZONES.map((zone) => [zone, zonePoints(rows, zone).map(({ rank, value }) => [rank, value] as RankPoint)]),
+    ) as Record<Zone, RankPoint[]>;
+    const overall = new Map<number, number>();
+    for (const row of rows) {
+      if (!row.rank || !row.points) continue;
+      const points = parseInt(row.points, 10);
+      const rank = parseInt(row.rank, 10);
+      overall.set(points, Math.min(rank, overall.get(points) ?? rank));
+    }
+    return {
+      id: set.id,
+      label: set.label,
+      athletes: set.athletes,
+      zones,
+      overall: Array.from(overall).sort((a, b) => a[0] - b[0]),
+    };
+  });
 }

@@ -15,6 +15,7 @@ const COPY = isEn
       oneRm: "1RM calculator",
       endurance: "Endurance zone calculator",
       results: "ATHX 2026 results",
+      rank: "ATHX rank estimator",
       about: "About",
       rights: "All rights reserved",
       events: "Upcoming ATHX in France",
@@ -26,6 +27,7 @@ const COPY = isEn
       oneRm: "Calculateur 1RM",
       endurance: "Calculateur Endurance zone",
       results: "Résultats ATHX 2026",
+      rank: "Estimateur de classement",
       about: "Qui suis-je",
       rights: "Tous droits réservés",
       events: "Prochains ATHX en France",
@@ -48,6 +50,7 @@ export default function Footer() {
             <Link href={href("/calculateur-1rm")}>{COPY.oneRm}</Link>
             <Link href={href("/calculateur-endurance-zone-athx")}>{COPY.endurance}</Link>
             <Link href={href("/scores-athx")}>{COPY.results}</Link>
+            <Link href={href("/estimateur-classement-athx")}>{COPY.rank}</Link>
             <Link href="/blog">Blog</Link>
             <Link href={href("/qui-suis-je")}>{COPY.about}</Link>
             {site.instagram && (
