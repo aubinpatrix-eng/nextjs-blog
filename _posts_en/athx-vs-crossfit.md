@@ -61,7 +61,7 @@ That's where many CrossFitters lose places. Two adjustments are often enough:
 1. **Two runs a week**, including a long one at an easy pace;
 2. **Regular SkiErg work**, in intervals and 10-minute blocks.
 
-To see how many metres you can expect, try the [Endurance zone calculator](/athx-endurance-zone-calculator), and read [how to build an engine that lasts 2h30](/blog/running-rowing-athx-endurance).
+To see how many metres you can expect, try the [Endurance zone calculator](/athx-endurance-zone-calculator), and read [how to prepare the run then the SkiErg](/blog/running-skierg-athx-endurance).
 
 ## Metcon X: familiar ground, but on tired legs
 

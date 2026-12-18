@@ -78,5 +78,5 @@ Fin mai, les températures peuvent déjà monter autour de Montpellier. Pendant 
 
 - **Logement** : Pérols est proche de l'aéroport et de la mer. Réservez tôt, fin mai c'est déjà la saison.
 - **Strength zone** : ouvrez à environ 90 % de votre maximum, puis montez. Estimez vos 2RM et 3RM avec le [calculateur 1RM](/calculateur-1rm).
-- **Endurance** : partez prudemment, la zone arrive après la force. Voir [course et endurance : construire un moteur qui tient 2h30](/blog/course-rameur-endurance-athx).
+- **Endurance** : partez prudemment, la zone arrive après la force. Voir [course puis SkiErg : le moteur de l'Endurance zone](/blog/course-rameur-endurance-athx).
 - **Metcon X** : le sac de sable surprend souvent. Travaillez-le dès les premières semaines avec [la technique du sac de sable](/blog/sac-de-sable-technique).

@@ -48,6 +48,6 @@ In practice: around 23 November 2026 for [ATHX Paris training](/athx-paris-train
 
 ## What if I haven't tested?
 
-The ATHX PREP program includes a week 0 of guided tests. And if you have a recent PR, enter it straight into the [calculator](/#cta). For the next step in your progression, read [back squat and overhead press: the two lifts not to neglect](/blog/squat-overhead-press-strength-zone).
+The ATHX PREP program includes a week 0 of guided tests. And if you have a recent PR, enter it straight into the [calculator](/#cta). For the next step in your progression, read [back squat and shoulder-to-overhead: the 2027 progression](/blog/squat-shoulder-to-overhead-strength-zone).
 
 [Try the free ATHX program](/free-athx-training-week) once you have your PRs: the week's loads are given as % of your maxes.

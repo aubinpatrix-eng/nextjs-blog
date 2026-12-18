@@ -29,13 +29,21 @@ La saison 2027 de l'ATHX change la **Strength zone**. Les formats de 2026 (1RM d
 
 ## Déroulé et scoring
 
-Les 20 minutes sont découpées en **fenêtres chronométrées**, une par mouvement, avec un temps de montée en charge. Pour le soulevé de terre, les athlètes disposent de **deux fenêtres d'une minute** (avec une minute de repos entre les deux) : le score retenu est **la moyenne des deux charges**.
+En solo, le workout chronométré dure **15 minutes**, découpées en **trois fenêtres de 5 minutes** :
+
+| Fenêtre | Mouvement |
+| --- | --- |
+| 0 → 5 min | 1RM shoulder-to-overhead |
+| 5 → 10 min | 2RM squat arrière |
+| 10 → 15 min | 3RM soulevé de terre |
+
+Chaque fenêtre inclut la montée en charge : une tentative ratée ne se rattrape pas sur la fenêtre suivante. Pour le soulevé de terre, on s'échauffe de 10 à 12 minutes, puis on dispose de **deux fenêtres d'une minute** (à 12 et à 14 minutes, avec une minute de repos entre les deux) : le score retenu est **la moyenne des deux charges**.
 
 **Le score de la zone est le total des charges** des trois mouvements. Chaque kilo compte, sur chacun des trois exercices.
 
 Quel total viser ? En 2026, en France, il fallait environ 280 kg chez les femmes et 430 kg chez les hommes pour entrer dans le top 10 % de la Strength zone (format 2026). Tous les paliers sont sur notre page [scores ATHX](/scores-athx).
 
-> Les durées exactes de chaque fenêtre et le nombre de tentatives sont précisés dans les workouts officiels de la saison.
+> Découpage publié par l'organisateur pour la saison 2027. Relisez les workouts officiels de votre étape avant la compétition, notamment si vous concourez en binôme.
 
 ## Choisir ses tentatives
 
@@ -54,4 +62,4 @@ Pour le soulevé de terre, visez **deux charges proches** : la moyenne compte, d
 - **Simulez les fenêtres** : chronométrez vos montées en charge pour savoir combien de séries vous pouvez caler dans le temps imparti.
 - **Gardez de l'énergie** : la Strength zone est suivie de l'endurance. Lisez [gérer la transition force → endurance](/blog/transition-force-endurance-mental).
 
-Pour la progression complète sur 12 semaines, voir [squat arrière et développé militaire : les mouvements à ne pas négliger](/blog/squat-developpe-militaire-strength-zone). Premier test de ce format en France : l'[ATHX Paris](/preparation-athx-paris), les 13 et 14 février 2027.
+Pour la progression complète sur 12 semaines, voir [squat arrière et shoulder-to-overhead : la progression pour 2027](/blog/squat-developpe-militaire-strength-zone). Premier test de ce format en France : l'[ATHX Paris](/preparation-athx-paris), les 13 et 14 février 2027.

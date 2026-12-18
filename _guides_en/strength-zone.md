@@ -30,13 +30,21 @@ The 2027 ATHX season changes the **Strength zone**. The 2026 formats (1RM strict
 
 ## How it runs and how it's scored
 
-The 20 minutes are split into **timed windows**, one per lift, with time to build up. For the deadlift, athletes get **two one-minute windows** (with one minute of rest in between): the score is **the average of the two loads**.
+Solo, the timed workout lasts **15 minutes**, split into **three 5-minute windows**:
+
+| Window | Lift |
+| --- | --- |
+| 0 → 5 min | 1RM shoulder-to-overhead |
+| 5 → 10 min | 2RM back squat |
+| 10 → 15 min | 3RM deadlift |
+
+Each window includes your build-up: a missed attempt can't be made up in the next window. For the deadlift, you warm up from 10 to 12 minutes, then get **two one-minute windows** (at 12 and 14 minutes, with one minute of rest in between): the score is **the average of the two loads**.
 
 **The zone score is the total load** across the three lifts. Every kilo counts, on each of the three exercises.
 
 What total should you aim for? In 2026, in France, it took about 280 kg for women and 430 kg for men to reach the top 10% of the Strength zone (2026 format). All the levels are on our [ATHX results](/athx-results) page.
 
-> The exact length of each window and the number of attempts are set out in the official workouts for the season.
+> Breakdown published by the organiser for the 2027 season. Read the official workouts for your event again before the competition, especially if you compete in pairs.
 
 ## Choosing your attempts
 
@@ -55,4 +63,4 @@ For the deadlift, aim for **two similar loads**: the average counts, so a miss i
 - **Simulate the windows**: time your build-ups to know how many sets you can fit into the time allowed.
 - **Save some energy**: the Strength zone is followed by endurance. Read [managing the strength → endurance transition](/blog/strength-to-endurance-transition).
 
-For the full 12-week progression, see [back squat and overhead press: the lifts not to neglect](/blog/squat-overhead-press-strength-zone). The first test of this format in France: [ATHX Paris](/athx-paris-training), on 13 and 14 February 2027.
+For the full 12-week progression, see [back squat and shoulder-to-overhead: the 2027 progression](/blog/squat-shoulder-to-overhead-strength-zone). The first test of this format in France: [ATHX Paris](/athx-paris-training), on 13 and 14 February 2027.

@@ -7,13 +7,13 @@ menuLabel: Endurance zone
 parent: athx-2027-workouts
 order: 2
 kicker: Zone 4 · 30 minutes
-excerpt: "ATHX 2027 Endurance zone: a fixed-distance run (3 km in ATHX and Pro) then as many SkiErg metres as possible within 24 minutes. Format, pairs, pacing and training."
-summary: "In 2027, the ATHX Endurance zone becomes a two-part effort: a fixed-distance run (3 km in ATHX and Pro, less in Lite), then as many SkiErg metres as possible in the time left, with a 24-minute cap. The score is the distance. The key: don't burn out on the run, so you keep time and power for the SkiErg."
+excerpt: "ATHX 2027 Endurance zone: a fixed-distance run (3 km in ATHX and Pro, 2.4 km in Lite) then as many SkiErg metres as possible within 24 minutes. Format, pairs, pacing and training."
+summary: "In 2027, the ATHX Endurance zone becomes a two-part effort: a fixed-distance run (3 km in ATHX and Pro, 2.4 km in Lite), then as many SkiErg metres as possible in the time left, with a 24-minute cap. The score is the distance. The key: don't burn out on the run, so you keep time and power for the SkiErg."
 faq:
   - question: What is the format of the ATHX 2027 Endurance zone?
     answer: A fixed-distance run, then as many SkiErg metres as possible in the time left, all within a 24-minute cap.
   - question: What is the run distance at ATHX 2027?
-    answer: 3 km for ATHX and Pro athletes in the individual format. The distance is shorter in the Lite category; check it in the official workouts for your event.
+    answer: 3 km in ATHX and Pro, 2.4 km in Lite. Everyone then finishes on the SkiErg.
   - question: How does the Endurance zone work in pairs?
     answer: Both athletes start the run together. As soon as the first one has covered the distance, they can start skiing.
   - question: Should I run fast to get more time on the SkiErg?
@@ -24,7 +24,7 @@ faq:
 
 The Endurance zone comes right after the Refuel zone. In 2027, it has **two parts, within a 24-minute cap**:
 
-1. **A fixed-distance run**: **3 km** for ATHX and Pro athletes in the individual format. The distance is shorter in Lite: check it in the official workouts.
+1. **A fixed-distance run**: **3 km** in ATHX and Pro, **2.4 km** in Lite.
 2. **As many SkiErg metres as possible** in the time left.
 
 The score is the **total distance**. The faster you run, the more time you have left to ski, but the more tired you are when you reach the SkiErg. It's all about balance.
@@ -55,4 +55,4 @@ To find out how many metres you'll cover at your paces, use our [Endurance zone 
 - **One combination session** every one to two weeks: a 3 km run straight into 10 to 15 minutes of SkiErg.
 - **Regular SkiErg work**: short intervals (8 × 250 m) and long blocks (2 × 10 min) to build power.
 
-The general principles are covered in [building an engine that lasts 2h30](/blog/running-rowing-athx-endurance). And for the mental side of linking it with strength: [the strength → endurance transition](/blog/strength-to-endurance-transition).
+The general principles are covered in [run then SkiErg: the Endurance zone engine](/blog/running-skierg-athx-endurance). And for the mental side of linking it with strength: [the strength → endurance transition](/blog/strength-to-endurance-transition).

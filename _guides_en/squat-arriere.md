@@ -42,4 +42,4 @@ The back squat is tested as a **2RM** in the [2027 Strength zone](/athx-2027-wor
 - Add front squats and pause squats for position and strength at the bottom.
 - Simulate the competition window: a timed build-up, then two attempts.
 
-Detailed 12-week progression in [back squat and overhead press](/blog/squat-overhead-press-strength-zone), and estimate your loads with the [1RM calculator](/1rm-calculator).
+Detailed 12-week progression in [back squat and shoulder-to-overhead](/blog/squat-shoulder-to-overhead-strength-zone), and estimate your loads with the [1RM calculator](/1rm-calculator).

@@ -79,5 +79,5 @@ At the end of May, temperatures can already climb around Montpellier. During the
 
 - **Accommodation**: Pérols is close to the airport and the sea. Book early, the end of May is already holiday season.
 - **Strength zone**: open at about 90% of your max, then go up. Estimate your 2RM and 3RM with the [1RM calculator](/1rm-calculator).
-- **Endurance**: start carefully, the zone comes after strength. See [running and endurance: building an engine that lasts 2h30](/blog/running-rowing-athx-endurance).
+- **Endurance**: start carefully, the zone comes after strength. See [run then SkiErg: the Endurance zone engine](/blog/running-skierg-athx-endurance).
 - **Metcon X**: the sandbag often catches people out. Work on it from the first weeks with [sandbag technique](/blog/sandbag-technique).

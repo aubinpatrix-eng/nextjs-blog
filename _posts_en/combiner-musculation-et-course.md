@@ -78,4 +78,4 @@ I learned this the hard way in Paris: without this specific work, I lost on endu
 - Keep most of your running easy, and add the rower and SkiErg.
 - Keep one combination session to prepare for the competition format.
 
-The [ATHX PREP program](/#cta) applies these rules over 12 weeks, with loads calculated from your PRs. To go further on cardio, read [building an engine that lasts 2h30](/blog/running-rowing-athx-endurance).
+The [ATHX PREP program](/#cta) applies these rules over 12 weeks, with loads calculated from your PRs. To go further on cardio, read [run then SkiErg: the Endurance zone engine](/blog/running-skierg-athx-endurance).

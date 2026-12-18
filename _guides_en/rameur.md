@@ -7,11 +7,11 @@ menuLabel: Rower
 parent: athx-movements
 order: 5
 kicker: Metcon X · Calories
-excerpt: "The rower opens and closes the ATHX 2027 Metcon X (40 to 60 calories depending on the category). Legs-back-arms technique, settings and strategy to save time."
-summary: "The rower opens and closes the ATHX 2027 Metcon X, in calories: 40 / 30 in Lite, 60 / 45 in ATHX and Pro (men / women). Power comes from the legs, then the back and finally the arms. On the first row, stay steady; on the last one, that's where places are won."
+excerpt: "The rower opens and closes the ATHX 2027 Metcon X (30 to 45 calories depending on the category). Legs-back-arms technique, settings and strategy to save time."
+summary: "The rower opens and closes the ATHX 2027 Metcon X, in calories: 30 / 20 in Lite, 45 / 35 in ATHX and Pro (men / women). Power comes from the legs, then the back and finally the arms. On the first row, stay steady; on the last one, that's where places are won."
 faq:
   - question: How many rower calories in Metcon X?
-    answer: "40 (men) or 30 (women) in Lite, 60 or 45 in ATHX and Pro, twice: at the start and at the end of the workout."
+    answer: "30 (men) or 20 (women) in Lite, 45 or 35 in ATHX and Pro, twice: at the start and at the end of the workout."
   - question: What damper setting on the rower?
     answer: "A damper between 5 and 7 suits most athletes. For calories, slightly higher resistance with powerful strokes is often more effective."
   - question: How do I get calories faster on the rower?
@@ -24,9 +24,9 @@ The [2027 Metcon X](/athx-2027-workouts/metcon-x) starts and ends on the rower, 
 
 | Category | Men | Women |
 | --- | --- | --- |
-| Lite | 40 cal | 30 cal |
-| ATHX | 60 cal | 45 cal |
-| Pro | 60 cal | 45 cal |
+| Lite | 30 cal | 20 cal |
+| ATHX | 45 cal | 35 cal |
+| Pro | 45 cal | 35 cal |
 
 ## The technique step by step
 
@@ -47,4 +47,4 @@ The [2027 Metcon X](/athx-2027-workouts/metcon-x) starts and ends on the rower, 
 - **Stroke rate too high** with powerless strokes.
 - **Feet badly strapped in**: take a few seconds to secure them properly.
 
-To fit the rower into your preparation, see [building an engine that lasts 2h30](/blog/running-rowing-athx-endurance).
+To fit the rower into your preparation, see [run then SkiErg: the Endurance zone engine](/blog/running-skierg-athx-endurance).

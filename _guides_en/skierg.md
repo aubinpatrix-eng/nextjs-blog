@@ -43,4 +43,4 @@ How many metres can you expect? Enter your running pace and your pace per 500 m 
 - **Power**: 8 × 250 m fast, 1 min rest.
 - **ATHX-specific**: 3 km run then 12 to 15 min of SkiErg at race pace.
 
-For all your endurance work, see [building an engine that lasts 2h30](/blog/running-rowing-athx-endurance).
+For all your endurance work, see [run then SkiErg: the Endurance zone engine](/blog/running-skierg-athx-endurance).

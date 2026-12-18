@@ -11,7 +11,7 @@ excerpt: "ATHX Pro, the most demanding category: two 22.5 / 15 kg dumbbells over
 summary: "ATHX Pro is the category for experienced competitors: the same format as the ATHX category, but with the heaviest Metcon X loads (two 22.5 / 15 kg dumbbells overhead, bench press at 22.5 / 15 kg, 70 / 50 kg sandbag) and the strictest movement standards."
 faq:
   - question: What are the loads in ATHX Pro?
-    answer: "In Metcon X: 45 ground-to-overhead reps with two 22.5 kg (men) or 15 kg (women) dumbbells, bench press at 22.5 / 15 kg, and a 70 / 50 kg sandbag."
+    answer: "In Metcon X: 30 ground-to-overhead reps with two 22.5 kg (men) or 15 kg (women) dumbbells, bench press at 22.5 / 15 kg, and a 70 / 50 kg sandbag."
   - question: What level do I need for ATHX Pro?
     answer: "High strength foundations (Pro loads should stay a moderate fraction of your maxes), excellent endurance over 3 km and on the SkiErg, and competition experience."
   - question: Can I do ATHX Pro in pairs?
@@ -24,19 +24,19 @@ faq:
 | --- | --- |
 | Strength zone | 1RM shoulder-to-overhead, 2RM squat, 3RM deadlift, free loads |
 | Endurance zone | 3 km run, then max SkiErg metres (24 min cap) |
-| Metcon X | 60 / 45 rower cal, 45 to 60 reps, 2 dumbbells of 22.5 / 15 kg, 70 / 50 kg sandbag |
+| Metcon X | 45 / 35 rower cal, 30 reps per station, 2 dumbbells of 22.5 / 15 kg, 70 / 50 kg sandbag |
 
 ## Metcon X in ATHX Pro
 
-Loads men / women:
+Loads men / women, solo:
 
-- 60 / 45 rower calories
-- 45 ground-to-overhead reps with **two dumbbells**, 22.5 / 15 kg each
-- 60 dumbbell bench presses at 22.5 / 15 kg
-- 45 sandbag squats at 70 / 50 kg
-- 60 m sandbag carry at 70 / 50 kg
-- 45 burpees over the bench
-- 60 / 45 rower calories
+- 45 / 35 rower calories
+- 30 ground-to-overhead reps with **two dumbbells**, 22.5 / 15 kg each
+- 30 dumbbell bench presses at 22.5 / 15 kg
+- 30 sandbag squats at 70 / 50 kg
+- 30 m sandbag carry at 70 / 50 kg
+- 30 burpees over the bench
+- 45 / 35 rower calories
 
 With two dumbbells, the *ground-to-overhead* becomes a real strength-endurance test: see [the dumbbell technique](/athx-movements/dumbbell-ground-to-overhead).
 

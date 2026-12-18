@@ -44,7 +44,7 @@ In 2026, athletes tested a 1RM strict press, a 3RM squat and a 5RM deadlift. In 
 
 ### A run-then-SkiErg Endurance zone
 
-The run and rower combination is gone. In 2027, you run a **fixed distance (3 km in ATHX and Pro)**, then rack up **as many SkiErg metres as possible** in the time left, with a 24-minute cap. Pacing and the transition become decisive.
+The run and rower combination is gone. In 2027, you run a **fixed distance (3 km in ATHX and Pro, 2.4 km in Lite)**, then rack up **as many SkiErg metres as possible** in the time left, with a 24-minute cap. Pacing and the transition become decisive.
 
 To see where you stand against the 2026 season participants, check the [ATHX 2026 scores by level](/athx-results).
 
@@ -64,7 +64,7 @@ A fixed-distance run then a maximal effort on the SkiErg. Details and paces in [
 
 ### Metcon X: the finale
 
-A 7-station circuit with a 25-minute cap, scored on time. Reps and loads per category in [the 2027 Metcon X](/athx-2027-workouts/metcon-x).
+A 7-station circuit with a 25-minute cap, scored on time: 20 reps per station in Lite, 30 in ATHX and Pro. Reps and loads per category in [the 2027 Metcon X](/athx-2027-workouts/metcon-x).
 
 ## How to prepare for the 2027 workouts
 

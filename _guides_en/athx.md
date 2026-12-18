@@ -7,13 +7,13 @@ menuLabel: ATHX
 parent: athx-categories
 order: 2
 kicker: Category · Regular athletes
-excerpt: "The ATHX category, the heart of the competition: a 3 km run, a Metcon X with 45-60 reps, a 20 / 12.5 kg dumbbell and a 50 / 30 kg sandbag. Required level and training."
-summary: "The ATHX category is the standard category: a 3 km run in the Endurance zone and a full Metcon X (60 / 45 rower calories, 45 to 60 reps per station, 20 / 12.5 kg dumbbell, 50 / 30 kg sandbag). It's for regular athletes, comfortable with both strength and endurance."
+excerpt: "The ATHX category, the heart of the competition: a 3 km run, a Metcon X with 30 reps per station, a 20 / 12.5 kg dumbbell and a 50 / 30 kg sandbag. Required level and training."
+summary: "The ATHX category is the standard category: a 3 km run in the Endurance zone and a full Metcon X (45 / 35 rower calories, 30 reps per station, 20 / 12.5 kg dumbbell, 50 / 30 kg sandbag). It's for regular athletes, comfortable with both strength and endurance."
 faq:
   - question: What are the loads in the ATHX category?
     answer: "In Metcon X: a 20 kg (men) or 12.5 kg (women) dumbbell, and a 50 kg (men) or 30 kg (women) sandbag. In the Strength zone, loads are free."
   - question: What level do I need for the ATHX category?
-    answer: "Being able to run 3 km at a solid pace then ski, and get through 60 bench presses and 45 loaded sandbag squats within a circuit with a 25-minute cap."
+    answer: "Being able to run 3 km at a solid pace then ski, and get through 30 bench presses and 30 loaded sandbag squats within a circuit with a 25-minute cap."
   - question: ATHX or ATHX Pro, how do I choose?
     answer: If the Pro loads (22.5 / 15 kg dumbbells, 70 / 50 kg sandbag) are a large share of your maxes, stay in ATHX and aim for the top of the leaderboard.
 ---
@@ -26,21 +26,21 @@ It's the **standard** category, the one with the most athletes.
 | --- | --- |
 | Strength zone | 1RM shoulder-to-overhead, 2RM squat, 3RM deadlift, free loads |
 | Endurance zone | 3 km run, then max SkiErg metres (24 min cap) |
-| Metcon X | 60 / 45 rower cal, 45 to 60 reps per station, 20 / 12.5 kg dumbbell, 50 / 30 kg sandbag |
+| Metcon X | 45 / 35 rower cal, 30 reps per station, 20 / 12.5 kg dumbbell, 50 / 30 kg sandbag |
 
 ## Metcon X in the ATHX category
 
-Loads men / women:
+Loads men / women, solo:
 
-- 60 / 45 rower calories
-- 45 dumbbell ground-to-overhead at 20 / 12.5 kg
-- 60 dumbbell bench presses at 20 / 12.5 kg
-- 45 sandbag squats at 50 / 30 kg
-- 60 m sandbag carry at 50 / 30 kg
-- 45 burpees over the bench
-- 60 / 45 rower calories
+- 45 / 35 rower calories
+- 30 dumbbell ground-to-overhead at 20 / 12.5 kg
+- 30 dumbbell bench presses at 20 / 12.5 kg
+- 30 sandbag squats at 50 / 30 kg
+- 30 m sandbag carry at 50 / 30 kg
+- 30 burpees over the bench
+- 45 / 35 rower calories
 
-The upper-body volume (45 + 60 dumbbell reps) is the real challenge: see [the 2027 Metcon X](/athx-2027-workouts/metcon-x).
+The upper-body volume (30 + 30 dumbbell reps, back to back) is the real challenge: see [the 2027 Metcon X](/athx-2027-workouts/metcon-x).
 
 ## The required level
 

@@ -38,7 +38,7 @@ Le secret : ce sont les **hanches**, pas les bras, qui font le travail.
 - **Serrer trop fort la prise** : vous videz vos avant-bras pour la suite.
 - **Ne jamais s'entraîner avec un sac** : si votre salle n'en a pas, un sac de sport rempli de sacs de sable ou de riz fait l'affaire.
 
-En 2027, le sac sert à deux stations du Metcon X : 30 à 45 squats puis 60 m de portage, avec un sac de 20 à 70 kg selon la catégorie (voir [le Metcon X 2027](/workouts-athx-2027/metcon-x)).
+En 2027, le sac sert à deux stations du Metcon X : 20 à 30 squats puis 30 m de portage en solo, avec un sac de 20 à 70 kg selon la catégorie (voir [le Metcon X 2027](/workouts-athx-2027/metcon-x)).
 
 ## Comment l'intégrer à l'entraînement
 

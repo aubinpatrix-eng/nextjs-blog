@@ -23,7 +23,7 @@ Your **PR** (*personal record*) is your best performance to date. Your **1RM** i
 
 #### Programming loads as a percentage
 
-Most strength programs express loads as a **percentage of 1RM** (for example 5 × 3 at 80%). This makes every session heavy enough to progress without wearing you out, whatever your level. Two athletes who squat 80 kg and 140 kg can follow the same plan, with loads that fit them. Full example in [back squat and overhead press: the 12-week progression](/blog/squat-overhead-press-strength-zone).
+Most strength programs express loads as a **percentage of 1RM** (for example 5 × 3 at 80%). This makes every session heavy enough to progress without wearing you out, whatever your level. Two athletes who squat 80 kg and 140 kg can follow the same plan, with loads that fit them. Full example in [back squat and shoulder-to-overhead: the 12-week progression](/blog/squat-shoulder-to-overhead-strength-zone).
 
 #### Tracking your progress
 

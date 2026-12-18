@@ -36,7 +36,7 @@ faq:
 
 ### Rejected reps are costly
 
-In competition, a judge validates every rep. Incomplete range of motion (squat too high, arms not locked out) and the rep has to be redone. Over 60 bench presses, a few rejected reps can cost you places.
+In competition, a judge validates every rep. Incomplete range of motion (squat too high, arms not locked out) and the rep has to be redone. Over 30 bench presses, a few rejected reps can cost you places.
 
 ### Good technique saves energy
 

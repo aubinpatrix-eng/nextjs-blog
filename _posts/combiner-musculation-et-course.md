@@ -78,4 +78,4 @@ J'en ai fait l'expérience à Paris : sans ce travail spécifique, j'ai perdu su
 - Gardez la plupart de la course facile, et complétez avec le rameur et le SkiErg.
 - Gardez une séance d'enchaînement pour préparer le format de la compétition.
 
-Le [programme ATHX PREP](/#cta) applique ces règles sur 12 semaines, avec des charges calculées sur vos PR. Pour aller plus loin sur le cardio, lisez [construire un moteur qui tient 2h30](/blog/course-rameur-endurance-athx).
+Le [programme ATHX PREP](/#cta) applique ces règles sur 12 semaines, avec des charges calculées sur vos PR. Pour aller plus loin sur le cardio, lisez [course puis SkiErg : le moteur de l'Endurance zone](/blog/course-rameur-endurance-athx).

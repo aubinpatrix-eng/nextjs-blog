@@ -38,7 +38,7 @@ The secret: your **hips** do the work, not your arms.
 - **Gripping too hard**: you burn out your forearms for what comes next.
 - **Never training with a sandbag**: if your gym doesn't have one, a sports bag filled with bags of sand or rice will do.
 
-In 2027, the sandbag is used for two Metcon X stations: 30 to 45 squats then a 60 m carry, with a 20 to 70 kg bag depending on the category (see [the 2027 Metcon X](/athx-2027-workouts/metcon-x)).
+In 2027, the sandbag is used for two Metcon X stations: 20 to 30 squats then a 30 m carry when competing solo, with a 20 to 70 kg bag depending on the category (see [the 2027 Metcon X](/athx-2027-workouts/metcon-x)).
 
 ## How to fit it into your training
 

@@ -49,4 +49,4 @@ The bar starts **resting on the shoulders** (rack position) and must finish **ov
 - Push press in sets of 2 to 3 reps between 80 and 90% of 1RM.
 - Core work and shoulder and thoracic mobility.
 
-Estimate your max with the [1RM calculator](/1rm-calculator), and find the full progression in [back squat and overhead press: the progression](/blog/squat-overhead-press-strength-zone).
+Estimate your max with the [1RM calculator](/1rm-calculator), and find the full progression in [back squat and shoulder-to-overhead: the progression](/blog/squat-shoulder-to-overhead-strength-zone).
