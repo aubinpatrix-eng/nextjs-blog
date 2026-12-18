@@ -43,7 +43,7 @@ This is the biggest difference.
 | All-rounder who likes varied efforts | ATHX |
 | Someone who wants an identical format to compare times | Hyrox |
 
-Nothing stops you doing both! The foundation is the same: a good cardio engine and strong legs. But for ATHX, you also need **real heavy strength work**, often neglected by athletes coming from Hyrox or running. See [preparing for ATHX as a runner](/blog/athx-for-runners).
+Nothing stops you doing both! The foundation is the same: a good cardio engine and strong legs. But for ATHX, you also need **real heavy strength work**, often neglected by athletes coming from Hyrox or running. See [preparing for ATHX as a runner](/blog/athx-for-runners). And if you are coming from Hyrox, here is [the Hyrox to ATHX adaptation plan](/blog/hyrox-to-athx).
 
 ## Preparing for ATHX
 
