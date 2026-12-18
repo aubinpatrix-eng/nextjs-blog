@@ -91,6 +91,23 @@ export function getHome(): Home {
   return readData<Home>("home.json");
 }
 
+export type Testimonial = {
+  name: string;
+  detail?: string;
+  result?: string;
+  quote: string;
+  photo?: string;
+};
+
+export type Testimonials = { title: string; items: Testimonial[] };
+
+// Each site reads its own file: French testimonials never show on the English site.
+export function getTestimonials(): Testimonials {
+  const data = LOCALE === "fr" ? readJson<Testimonials>("testimonials.json") : readJson<Testimonials>(`${LOCALE}/testimonials.json`);
+  const items = (data?.items ?? []).filter((item) => item?.name && item?.quote);
+  return { title: data?.title ?? "", items };
+}
+
 export function getAbout(): About {
   return readData<About>("about.json");
 }
