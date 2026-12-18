@@ -52,7 +52,7 @@ All the data is on the [ATHX 2026 results](/athx-results) page.
 
 That's the main consequence of the system. One disastrous place in a zone weighs more than two very good places.
 
-The most telling example from 2026: **the best men's strength total (520 kg) finished 157th out of 280** overall. 1st in strength, but 268th in endurance and 189th in Metcon X, for 458 points. For women, the best in strength finished 33rd out of 115, for the same reason.
+The most telling example from 2026: **the best men's strength total (520 kg) finished 157th out of 280** overall. 1st in strength, but 268th in endurance and 189th in Metcon X, for 458 points. For women, the best in strength finished 33rd out of 115, for the same reason (see [ATHX for women](/blog/athx-for-women)).
 
 Conversely, two very different profiles can finish tied. Two women both finished 14th with 65 points: one with 19th, 26th and 20th, the other with 6th, 46th and 13th. The system doesn't reward a style, it rewards the total.
 

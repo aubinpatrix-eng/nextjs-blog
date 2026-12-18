@@ -52,7 +52,7 @@ Toutes les données sont sur la page [résultats ATHX 2026](/scores-athx).
 
 C'est la conséquence principale du système. Une place catastrophique dans une zone pèse plus lourd que deux très bonnes places.
 
-L'exemple le plus parlant de 2026 : **le meilleur total de force chez les hommes (520 kg) a fini 157ᵉ sur 280** au général. 1ᵉʳ en force, mais 268ᵉ en endurance et 189ᵉ au Metcon X, soit 458 points. Chez les femmes, la meilleure en force a fini 33ᵉ sur 115, pour la même raison.
+L'exemple le plus parlant de 2026 : **le meilleur total de force chez les hommes (520 kg) a fini 157ᵉ sur 280** au général. 1ᵉʳ en force, mais 268ᵉ en endurance et 189ᵉ au Metcon X, soit 458 points. Chez les femmes, la meilleure en force a fini 33ᵉ sur 115, pour la même raison (voir [l'ATHX pour les femmes](/blog/athx-femmes)).
 
 À l'inverse, deux profils très différents peuvent finir à égalité. Deux athlètes femmes ont toutes les deux fini 14ᵉ avec 65 points : l'une avec 19ᵉ, 26ᵉ et 20ᵉ, l'autre avec 6ᵉ, 46ᵉ et 13ᵉ. Le système ne récompense pas un style, il récompense le total.
 
