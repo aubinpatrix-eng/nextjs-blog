@@ -66,6 +66,6 @@ The rower opens and closes the workout. At the start, don't go out too fast; at 
 
 - **Break up your sets from the start**: for example 30 bench presses in sets of 8 to 10, with short rests, rather than going to failure.
 - **Keep a steady pace on the opening row**: that's when adrenaline makes you go out too fast.
-- **Train tired**: do simulations after a strength and running session, to reproduce real fatigue. More tips in [Metcon X explained](/blog/metcon-x-explained).
+- **Train tired**: do simulations after a strength and running session, to reproduce real fatigue. Key sessions and set breakdowns in [training for Metcon X under fatigue](/blog/metcon-x-explained).
 
 Since the loads differ by category, choose yours carefully: see [the ATHX categories](/athx-categories).

@@ -65,6 +65,6 @@ Le rameur ouvre et ferme le workout. Au départ, ne partez pas trop vite ; à la
 
 - **Découpez les séries dès le départ** : par exemple 30 développés couchés en séries de 8 à 10, avec des pauses courtes, plutôt que d'aller à l'échec.
 - **Gardez une allure régulière au rameur** d'ouverture : c'est le moment où l'adrénaline fait partir trop vite.
-- **Entraînez-vous fatigué** : placez des simulations après une séance de force et de course, pour reproduire la fatigue réelle. Plus de conseils dans [le Metcon X expliqué](/blog/metcon-x-explique).
+- **Entraînez-vous fatigué** : placez des simulations après une séance de force et de course, pour reproduire la fatigue réelle. Séances types et découpage des séries dans [préparer le Metcon X sous fatigue](/blog/metcon-x-explique).
 
 Les charges étant différentes selon la catégorie, choisissez bien la vôtre : voir [les catégories ATHX](/categories-athx).
