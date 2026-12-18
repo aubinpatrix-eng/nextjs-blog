@@ -10,7 +10,7 @@ excerpt: "ATHX Pro, la catégorie la plus exigeante : deux haltères de 22,5 / 1
 summary: "ATHX Pro est la catégorie des compétiteurs confirmés : même format que la catégorie ATHX, mais avec les charges les plus lourdes au Metcon X (deux haltères de 22,5 / 15 kg au-dessus de la tête, développé couché à 22,5 / 15 kg, sac de 70 / 50 kg) et les standards de mouvement les plus exigeants."
 faq:
   - question: Quelles sont les charges en ATHX Pro ?
-    answer: "Dans le Metcon X : 45 répétitions avec deux haltères de 22,5 kg (hommes) ou 15 kg (femmes) du sol au-dessus de la tête, développé couché à 22,5 / 15 kg, sac de sable de 70 / 50 kg."
+    answer: "Dans le Metcon X : 30 répétitions avec deux haltères de 22,5 kg (hommes) ou 15 kg (femmes) du sol au-dessus de la tête, développé couché à 22,5 / 15 kg, sac de sable de 70 / 50 kg."
   - question: Quel niveau faut-il pour l'ATHX Pro ?
     answer: "Des bases de force élevées (les charges Pro doivent rester une fraction modérée de vos maximums), une excellente endurance sur 3 km et SkiErg, et une expérience de la compétition."
   - question: Peut-on faire l'ATHX Pro en binôme ?
@@ -23,19 +23,19 @@ faq:
 | --- | --- |
 | Strength zone | 1RM shoulder-to-overhead, 2RM squat, 3RM soulevé de terre, charges libres |
 | Endurance zone | 3 km de course, puis maximum de mètres au SkiErg (24 min max) |
-| Metcon X | 60 / 45 cal de rameur, 45 à 60 reps, 2 haltères 22,5 / 15 kg, sac 70 / 50 kg |
+| Metcon X | 45 / 35 cal de rameur, 30 reps par station, 2 haltères 22,5 / 15 kg, sac 70 / 50 kg |
 
 ## Le Metcon X en ATHX Pro
 
-Charges hommes / femmes :
+Charges hommes / femmes, en solo :
 
-- 60 / 45 calories de rameur
-- 45 répétitions avec **deux haltères** du sol au-dessus de la tête, 22,5 / 15 kg chacun
-- 60 développés couchés aux haltères à 22,5 / 15 kg
-- 45 squats au sac à 70 / 50 kg
-- 60 m de portage du sac à 70 / 50 kg
-- 45 burpees par-dessus le banc
-- 60 / 45 calories de rameur
+- 45 / 35 calories de rameur
+- 30 répétitions avec **deux haltères** du sol au-dessus de la tête, 22,5 / 15 kg chacun
+- 30 développés couchés aux haltères à 22,5 / 15 kg
+- 30 squats au sac à 70 / 50 kg
+- 30 m de portage du sac à 70 / 50 kg
+- 30 burpees par-dessus le banc
+- 45 / 35 calories de rameur
 
 Avec deux haltères, le *ground-to-overhead* devient un vrai test de force-endurance : voir [la technique aux haltères](/mouvements-athx/ground-to-overhead-halteres).
 

@@ -42,4 +42,4 @@ Combien de mètres pouvez-vous espérer ? Entrez votre allure de course et votre
 - **Puissance** : 8 × 250 m rapides, 1 min de récupération.
 - **Spécifique ATHX** : 3 km de course puis 12 à 15 min de SkiErg à allure de compétition.
 
-Pour tout le travail d'endurance, voir [construire un moteur qui tient 2h30](/blog/course-rameur-endurance-athx).
+Pour tout le travail d'endurance, voir [course puis SkiErg : le moteur de l'Endurance zone](/blog/course-rameur-endurance-athx).

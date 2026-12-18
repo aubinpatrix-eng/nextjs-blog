@@ -61,7 +61,7 @@ C'est là que beaucoup de crossfitteurs perdent des places. Deux ajustements suf
 1. **Deux séances de course par semaine**, dont une longue à allure facile ;
 2. **Du SkiErg régulier**, en fractionné et en blocs de 10 minutes.
 
-Pour savoir combien de mètres vous pouvez espérer, testez le [calculateur Endurance zone](/calculateur-endurance-zone-athx), et lisez [comment construire un moteur qui tient 2h30](/blog/course-rameur-endurance-athx).
+Pour savoir combien de mètres vous pouvez espérer, testez le [calculateur Endurance zone](/calculateur-endurance-zone-athx), et lisez [comment préparer la course puis le SkiErg](/blog/course-rameur-endurance-athx).
 
 ## Le Metcon X : terrain connu, mais sur la fatigue
 

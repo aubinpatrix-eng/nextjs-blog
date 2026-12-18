@@ -41,4 +41,4 @@ Le squat arrière est testé en **2RM** dans la [Strength zone 2027](/workouts-a
 - Ajoutez du squat avant et du squat pause pour la position et la solidité en bas.
 - Simulez la fenêtre de compétition : montée en charge chronométrée, puis deux tentatives.
 
-Progression détaillée sur 12 semaines dans [squat arrière et développé militaire](/blog/squat-developpe-militaire-strength-zone), et estimation de vos charges avec le [calculateur 1RM](/calculateur-1rm).
+Progression détaillée sur 12 semaines dans [squat arrière et shoulder-to-overhead](/blog/squat-developpe-militaire-strength-zone), et estimation de vos charges avec le [calculateur 1RM](/calculateur-1rm).

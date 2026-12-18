@@ -5,12 +5,12 @@ heading: Ground-to-overhead aux haltères
 menuLabel: Ground-to-overhead haltères
 parent: mouvements-athx
 order: 6
-kicker: Metcon X · 30 à 45 reps
-excerpt: "Le ground-to-overhead aux haltères du Metcon X ATHX 2027 : 30 à 45 répétitions à 15-22,5 kg selon la catégorie. Technique, standard et stratégie pour ne pas griller les épaules."
-summary: "Le ground-to-overhead consiste à amener un haltère du sol au-dessus de la tête, bras verrouillé. C'est la deuxième station du Metcon X 2027 : 30 répétitions en Lite (15 / 7,5 kg), 45 en ATHX (20 / 12,5 kg) et 45 avec deux haltères en Pro (22,5 / 15 kg chacun). La puissance doit venir des jambes et des hanches pour préserver les épaules avant le développé couché."
+kicker: Metcon X · 20 à 30 reps
+excerpt: "Le ground-to-overhead aux haltères du Metcon X ATHX 2027 : 20 à 30 répétitions à 15-22,5 kg selon la catégorie. Technique, standard et stratégie pour ne pas griller les épaules."
+summary: "Le ground-to-overhead consiste à amener un haltère du sol au-dessus de la tête, bras verrouillé. C'est la deuxième station du Metcon X 2027 : 20 répétitions en Lite (15 / 7,5 kg), 30 en ATHX (20 / 12,5 kg) et 30 avec deux haltères en Pro (22,5 / 15 kg chacun). La puissance doit venir des jambes et des hanches pour préserver les épaules avant le développé couché."
 faq:
   - question: Combien de répétitions de ground-to-overhead au Metcon X ?
-    answer: "30 en Lite avec un haltère de 15 / 7,5 kg, 45 en ATHX avec 20 / 12,5 kg, et 45 en Pro avec deux haltères de 22,5 / 15 kg."
+    answer: "20 en Lite avec un haltère de 15 / 7,5 kg, 30 en ATHX avec 20 / 12,5 kg, et 30 en Pro avec deux haltères de 22,5 / 15 kg."
   - question: Faut-il alterner les bras ?
     answer: "Avec un seul haltère, alterner les bras permet de répartir la fatigue. Vérifiez les standards officiels pour les règles exactes de changement de main."
   - question: Snatch ou clean and jerk aux haltères ?
@@ -23,9 +23,9 @@ C'est la deuxième station du [Metcon X 2027](/workouts-athx-2027/metcon-x), jus
 
 | Catégorie | Répétitions | Charge (H / F) |
 | --- | --- | --- |
-| Lite | 30 | 1 haltère de 15 / 7,5 kg |
-| ATHX | 45 | 1 haltère de 20 / 12,5 kg |
-| Pro | 45 | 2 haltères de 22,5 / 15 kg |
+| Lite | 20 | 1 haltère de 15 / 7,5 kg |
+| ATHX | 30 | 1 haltère de 20 / 12,5 kg |
+| Pro | 30 | 2 haltères de 22,5 / 15 kg |
 
 Une répétition est validée quand l'haltère, parti du sol, est **stabilisé au-dessus de la tête, bras verrouillé**, hanches et genoux tendus.
 
@@ -41,7 +41,7 @@ On monte d'abord l'haltère à l'épaule, puis on le pousse au-dessus de la têt
 
 ## Les points clés
 
-- **Les jambes et les hanches font le travail**, pas l'épaule : vous en aurez besoin pour les 60 développés couchés qui suivent.
+- **Les jambes et les hanches font le travail**, pas l'épaule : vous en aurez besoin pour les développés couchés qui suivent.
 - **Dos neutre** au moment de ramasser l'haltère.
 - **Fractionnez** : par exemple des séries de 8 à 10, avec quelques secondes de pause.
 

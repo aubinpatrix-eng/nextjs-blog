@@ -35,7 +35,7 @@ faq:
 
 ### Des répétitions refusées coûtent cher
 
-En compétition, un juge valide chaque répétition. Une amplitude incomplète (squat trop haut, bras non verrouillés) et la répétition est à refaire. Sur 60 développés couchés, quelques répétitions refusées peuvent coûter des places.
+En compétition, un juge valide chaque répétition. Une amplitude incomplète (squat trop haut, bras non verrouillés) et la répétition est à refaire. Sur 30 développés couchés, quelques répétitions refusées peuvent coûter des places.
 
 ### Une bonne technique économise de l'énergie
 

@@ -23,7 +23,7 @@ Votre **PR** (*personal record*) est votre meilleure performance réalisée à c
 
 #### Programmer ses charges en pourcentage
 
-La plupart des programmes de force expriment les charges en **pourcentage du 1RM** (par exemple 5 × 3 à 80 %). Cela garantit que chaque séance est assez lourde pour progresser, sans vous épuiser, quel que soit votre niveau. Deux athlètes qui squattent 80 kg et 140 kg suivent ainsi le même plan, avec des charges adaptées. Exemple complet dans [squat arrière et développé militaire : la progression sur 12 semaines](/blog/squat-developpe-militaire-strength-zone).
+La plupart des programmes de force expriment les charges en **pourcentage du 1RM** (par exemple 5 × 3 à 80 %). Cela garantit que chaque séance est assez lourde pour progresser, sans vous épuiser, quel que soit votre niveau. Deux athlètes qui squattent 80 kg et 140 kg suivent ainsi le même plan, avec des charges adaptées. Exemple complet dans [squat arrière et shoulder-to-overhead : la progression sur 12 semaines](/blog/squat-developpe-militaire-strength-zone).
 
 #### Suivre sa progression
 

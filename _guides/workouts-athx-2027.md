@@ -43,7 +43,7 @@ En 2026, on testait un 1RM développé strict, un 3RM squat et un 5RM soulevé d
 
 ### Une Endurance zone course puis SkiErg
 
-L'enchaînement course et rameur disparaît. En 2027, on court une **distance fixe (3 km en ATHX et Pro)**, puis on accumule **le maximum de mètres au SkiErg** dans le temps restant, avec une limite de 24 minutes. La gestion d'allure et la transition deviennent décisives.
+L'enchaînement course et rameur disparaît. En 2027, on court une **distance fixe (3 km en ATHX et Pro, 2,4 km en Lite)**, puis on accumule **le maximum de mètres au SkiErg** dans le temps restant, avec une limite de 24 minutes. La gestion d'allure et la transition deviennent décisives.
 
 Pour situer votre niveau par rapport aux participants de la saison 2026, consultez les [scores ATHX 2026 par palier](/scores-athx).
 
@@ -63,7 +63,7 @@ Une course de distance fixe puis un effort maximal au SkiErg. Le détail et les 
 
 ### Metcon X : le final
 
-Un circuit de 7 stations en 25 minutes maximum, noté au temps. Les répétitions et charges par catégorie dans [le Metcon X 2027](/workouts-athx-2027/metcon-x).
+Un circuit de 7 stations en 25 minutes maximum, noté au temps : 20 répétitions par station en Lite, 30 en ATHX et en Pro. Les répétitions et charges par catégorie dans [le Metcon X 2027](/workouts-athx-2027/metcon-x).
 
 ## Comment préparer les workouts 2027
 

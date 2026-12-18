@@ -6,13 +6,13 @@ menuLabel: Endurance zone
 parent: workouts-athx-2027
 order: 2
 kicker: Zone 4 · 30 minutes
-excerpt: "Endurance zone ATHX 2027 : une course de distance fixe (3 km en ATHX et Pro) puis un maximum de mètres au SkiErg en 24 minutes. Format, binômes, allures et entraînement."
-summary: "En 2027, l'Endurance zone de l'ATHX devient un effort en deux temps : une course de distance fixe (3 km en ATHX et Pro, moins en Lite), puis un maximum de mètres au SkiErg dans le temps restant, avec une limite de 24 minutes. Le score est la distance. La clé : ne pas griller la course, pour garder du temps et de la puissance pour le SkiErg."
+excerpt: "Endurance zone ATHX 2027 : une course de distance fixe (3 km en ATHX et Pro, 2,4 km en Lite) puis un maximum de mètres au SkiErg en 24 minutes. Format, binômes, allures et entraînement."
+summary: "En 2027, l'Endurance zone de l'ATHX devient un effort en deux temps : une course de distance fixe (3 km en ATHX et Pro, 2,4 km en Lite), puis un maximum de mètres au SkiErg dans le temps restant, avec une limite de 24 minutes. Le score est la distance. La clé : ne pas griller la course, pour garder du temps et de la puissance pour le SkiErg."
 faq:
   - question: Quel est le format de l'Endurance zone ATHX 2027 ?
     answer: Une course de distance fixe, puis un maximum de mètres au SkiErg dans le temps restant, le tout dans une limite de 24 minutes.
   - question: Quelle distance de course à l'ATHX 2027 ?
-    answer: 3 km pour les athlètes ATHX et Pro en individuel. La distance est réduite en catégorie Lite ; vérifiez-la dans les workouts officiels de votre étape.
+    answer: 3 km en ATHX et en Pro, 2,4 km en Lite. Tout le monde termine ensuite au SkiErg.
   - question: Comment fonctionne l'Endurance zone en binôme ?
     answer: Les deux athlètes démarrent la course ensemble. Dès que le premier a couvert la distance, il peut commencer à skier.
   - question: Faut-il courir vite pour avoir plus de temps au SkiErg ?
@@ -23,7 +23,7 @@ faq:
 
 L'Endurance zone arrive juste après la Refuel zone. En 2027, elle se joue en **deux temps, dans une limite de 24 minutes** :
 
-1. **Une course de distance fixe** : **3 km** pour les athlètes ATHX et Pro en individuel. La distance est réduite en Lite : vérifiez-la dans les workouts officiels.
+1. **Une course de distance fixe** : **3 km** en ATHX et en Pro, **2,4 km** en Lite.
 2. **Le maximum de mètres au SkiErg** dans le temps restant.
 
 Le score est la **distance totale**. Plus vous courez vite, plus il vous reste de temps pour skier, mais plus vous arrivez fatigué au SkiErg. Tout est une question d'équilibre.
@@ -54,4 +54,4 @@ Pour savoir combien de mètres vous ferez selon vos allures, utilisez notre [cal
 - **Une séance d'enchaînement** toutes les une à deux semaines : 3 km de course directement suivis de 10 à 15 minutes de SkiErg.
 - **Du SkiErg régulier** : fractionné court (8 × 250 m) et blocs longs (2 × 10 min) pour construire la puissance.
 
-Les principes généraux sont détaillés dans [construire un moteur qui tient 2h30](/blog/course-rameur-endurance-athx). Et pour la gestion mentale de l'enchaînement avec la force : [la transition force → endurance](/blog/transition-force-endurance-mental).
+Les principes généraux sont détaillés dans [course puis SkiErg : le moteur de l'Endurance zone](/blog/course-rameur-endurance-athx). Et pour la gestion mentale de l'enchaînement avec la force : [la transition force → endurance](/blog/transition-force-endurance-mental).

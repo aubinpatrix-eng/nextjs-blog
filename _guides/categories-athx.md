@@ -11,7 +11,7 @@ heroImage: /assets/images/athx/athx-metcon-halteres.webp
 heroImageAlt: Athlète avec un haltère au-dessus de la tête dans le Metcon X de l'ATHX
 faq:
   - question: Quelles sont les catégories de l'ATHX ?
-    answer: "Trois catégories : ATHX Lite (débutants et première compétition), ATHX (athlètes réguliers) et ATHX Pro (compétiteurs confirmés). Chacune se court en solo ou en binôme, hommes, femmes ou mixte."
+    answer: "Trois catégories : ATHX Lite (débutants et première compétition), ATHX (athlètes réguliers) et ATHX Pro (compétiteurs confirmés). Chacune se court en solo ou en binôme, hommes, femmes ou mixte (le Lite est ouvert au solo depuis 2027)."
   - question: Qu'est-ce qui change entre les catégories ?
     answer: "Les charges et le nombre de répétitions du Metcon X, et la distance de course en Lite. Le format, les zones et les durées sont identiques. Dans la Strength zone, chacun choisit ses charges."
   - question: Peut-on changer de catégorie d'une compétition à l'autre ?
@@ -26,14 +26,14 @@ Toutes les catégories passent par les **mêmes 6 zones, avec les mêmes durées
 | --- | --- | --- | --- |
 | Pour qui ? | Première compétition, niveau intermédiaire | Athlètes réguliers | Compétiteurs confirmés |
 | Strength zone | Charges libres | Charges libres | Charges libres |
-| Course (Endurance) | Distance réduite | 3 km | 3 km |
+| Course (Endurance) | 2,4 km | 3 km | 3 km |
 | Metcon X | Volume et charges réduits | Standard | Charges les plus lourdes |
 | Haltère Metcon X (H / F) | 15 / 7,5 kg | 20 / 12,5 kg | 22,5 / 15 kg (2 haltères au-dessus de la tête) |
 | Sac de sable (H / F) | 30 / 20 kg | 50 / 30 kg | 70 / 50 kg |
 
 ## Les charges du Metcon X par catégorie
 
-C'est dans le Metcon X que l'écart entre catégories est le plus net : de **30 à 60 répétitions** par station et des charges qui varient du simple au double. Le détail complet station par station est dans [le Metcon X 2027](/workouts-athx-2027/metcon-x).
+C'est dans le Metcon X que l'écart entre catégories est le plus net : **20 répétitions par station en Lite, 30 en ATHX et en Pro** (en solo), et des charges qui varient du simple au double. Le détail complet station par station est dans [le Metcon X 2027](/workouts-athx-2027/metcon-x).
 
 ## Et dans la Strength zone ?
 
