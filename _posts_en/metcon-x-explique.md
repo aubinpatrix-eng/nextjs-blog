@@ -1,8 +1,8 @@
 ---
-title: "Metcon X explained: why it makes the difference in the ranking"
-seoTitle: "Metcon X explained: the key to the ATHX ranking"
+title: "Training for Metcon X: why it decides the ranking and how to perform tired"
+seoTitle: "How to train for ATHX Metcon X under fatigue"
 slug: metcon-x-explained
-excerpt: "What the last ATHX block involves, why it's so decisive and how to simulate it in training so you don't discover it on race day."
+excerpt: "Metcon X comes when your tank is already half empty. Why that's where the gaps open up, and the session to train for performing tired."
 tag: Format
 date: 2026-09-22
 summary: "Metcon X is the last ATHX block: an intense effort that comes when fatigue has already set in, which widens the gaps in the ranking. To prepare for it, place short, intense circuits after strength and endurance work, once every one to two weeks."

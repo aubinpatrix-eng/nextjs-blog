@@ -1,7 +1,7 @@
 ---
 title: "Shoulder-to-overhead: technique, ATHX standard and how to lift heavier"
 slug: shoulder-to-overhead
-seoTitle: "Shoulder-to-overhead: ATHX technique"
+seoTitle: "Shoulder-to-overhead for ATHX: technique and 1RM"
 heading: Shoulder-to-overhead
 menuLabel: Shoulder-to-overhead
 parent: athx-movements

@@ -1,6 +1,6 @@
 ---
 title: "Préparer l'ATHX en binôme : format, stratégie et entraînement à deux"
-seoTitle: "ATHX en binôme : format, stratégie, entraînement"
+seoTitle: "ATHX en binôme : format, stratégie et séances"
 slug: preparer-athx-en-binome
 excerpt: "ATHX en binôme : comment se déroulent la Strength zone, l'Endurance zone et le Metcon X à deux, comment choisir son partenaire, répartir l'effort et s'entraîner ensemble."
 tag: Format

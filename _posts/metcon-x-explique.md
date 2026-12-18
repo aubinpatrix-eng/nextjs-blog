@@ -1,8 +1,8 @@
 ---
-title: "Le Metcon X expliqué : pourquoi il fait la différence au classement"
-seoTitle: "Metcon X expliqué : la clé du classement ATHX"
+title: "Préparer le Metcon X : pourquoi il décide du classement et comment s'entraîner fatigué"
+seoTitle: "Préparer le Metcon X ATHX : s'entraîner fatigué"
 slug: metcon-x-explique
-excerpt: "Ce que recouvre le dernier bloc de l'ATHX, pourquoi il est si décisif et comment le simuler à l'entraînement pour ne pas le découvrir le jour J."
+excerpt: "Le Metcon X arrive quand le réservoir est déjà entamé. Pourquoi c'est là que les écarts se creusent, et la séance type pour s'entraîner à performer fatigué."
 tag: Format
 date: 2026-09-22
 summary: 'Le Metcon X est le dernier bloc de l''ATHX : un effort intense qui arrive quand la fatigue est déjà là, ce qui creuse les écarts au classement. Pour le préparer, il faut placer des circuits courts et intenses après un travail de force et d''endurance, une fois toutes les une à deux semaines.'

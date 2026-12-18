@@ -1,6 +1,6 @@
 ---
 title: "ATHX vs Hyrox: what are the differences and which should you choose?"
-seoTitle: "ATHX vs Hyrox: differences and which to choose"
+seoTitle: "ATHX vs Hyrox 2027: differences, which to choose"
 slug: athx-vs-hyrox
 excerpt: "Hyrox is a fitness marathon, ATHX a decathlon. Format, the role of strength, recovery: the real differences to choose the right competition."
 tag: Format

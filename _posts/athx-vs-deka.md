@@ -1,6 +1,6 @@
 ---
 title: "ATHX vs DEKA : quelles différences entre les deux compétitions ?"
-seoTitle: "ATHX vs DEKA : différences et lequel choisir"
+seoTitle: "ATHX vs DEKA 2027 : différences, lequel choisir"
 slug: athx-vs-deka
 excerpt: "ATHX ou DEKA (FIT, MILE, STRONG) ? Format, place de la course et de la force, chrono continu ou zones : les différences pour choisir votre compétition de fitness hybride."
 tag: Format
