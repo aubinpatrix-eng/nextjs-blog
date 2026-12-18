@@ -1,4 +1,5 @@
 import { href, isEn } from "@/lib/i18n";
+import { localPath } from "@/lib/paths";
 import type { TocEntry } from "@/lib/markdownToHtml";
 import type { About } from "@/lib/site";
 import Link from "next/link";
@@ -42,20 +43,53 @@ export function ArticleFaq({ faq }: { faq: { question: string; answer: string }[
   );
 }
 
+// Short signature under the page title: photo, name and the credential that makes the author worth reading.
+export function AuthorByline({ about, updated }: { about: About; updated?: string | Date }) {
+  // Front matter dates can arrive as Date objects (YAML) or strings.
+  const iso = updated ? (updated instanceof Date ? updated.toISOString() : String(updated)).slice(0, 10) : undefined;
+  return (
+    <div className="author-byline">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={about.avatar || about.photo} alt="" width={40} height={40} />
+      <div>
+        <span>
+          {isEn ? "By" : "Par"} <Link href={href("/qui-suis-je")}>{about.name}</Link>
+        </span>
+        {about.headline && <span className="author-byline-cred">{about.headline}</span>}
+        {iso && (
+          <span className="author-byline-cred">
+            {isEn ? "Updated" : "Mis à jour le"}{" "}
+            <time dateTime={iso}>
+              {new Date(iso).toLocaleDateString(isEn ? "en-GB" : "fr-FR", { day: "numeric", month: "long", year: "numeric" })}
+            </time>
+          </span>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export function AuthorBox({ about }: { about: About }) {
+  const raceReport = localPath("/blog/retour-experience-athx-paris-2026");
   return (
     <aside className="author-box" aria-label={isEn ? "Author" : "Auteur"}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={about.avatar || about.photo} alt={about.name} width={160} height={160} loading="lazy" />
       <div>
-        <div className="author-label">{isEn ? "Author" : "Auteur"}</div>
+        <div className="author-label">{isEn ? "Written by" : "Écrit par"}</div>
         <Link href={href("/qui-suis-je")} className="author-name">
           {about.name}
         </Link>
+        {about.headline && <div className="author-cred">{about.headline}</div>}
         <p>{about.bio}</p>
-        <Link href={href("/qui-suis-je")} className="post-read">
-          {isEn ? "More about the author" : "En savoir plus sur l'auteur"}
-        </Link>
+        <div className="author-links">
+          <Link href={href("/qui-suis-je")} className="post-read">
+            {isEn ? "My story" : "Mon parcours"}
+          </Link>
+          <Link href={raceReport} className="post-read">
+            {isEn ? "My ATHX Paris race report" : "Mon retour d'expérience ATHX Paris"}
+          </Link>
+        </div>
       </div>
     </aside>
   );

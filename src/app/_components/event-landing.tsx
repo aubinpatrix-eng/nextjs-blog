@@ -1,4 +1,4 @@
-import { ArticleFaq, AuthorBox, KeyTakeaways, TableOfContents } from "@/app/_components/article-blocks";
+import { ArticleFaq, AuthorBox, AuthorByline, KeyTakeaways, TableOfContents } from "@/app/_components/article-blocks";
 import JsonLd from "@/app/_components/json-ld";
 import NewsletterForm from "@/app/_components/newsletter-form";
 import PrCalculator from "@/app/_components/pr-calculator";
@@ -131,6 +131,7 @@ export default async function EventLanding({ event }: { event: AthxEvent }) {
             <div className="kicker">{event.kicker}</div>
             <h1 className="h-hero event-title">{event.heading || event.title}</h1>
             <p className="lede">{event.excerpt}</p>
+            <AuthorByline about={about} updated={event.updated} />
             <dl className="event-facts">
               <div>
                 <dt>{COPY.dates}</dt>

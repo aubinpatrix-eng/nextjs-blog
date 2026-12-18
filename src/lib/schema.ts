@@ -13,6 +13,7 @@ export function personSchema(site: Site, about: About) {
     url: `${site.url}${href("/qui-suis-je")}`,
     image: `${site.url}${about.avatar || about.photo}`,
     description: about.bio,
+    ...(about.headline && { award: about.headline }),
     jobTitle: isEn ? "ATHX coach and athlete" : "Coach et athlète ATHX",
     knowsAbout: isEn
       ? ["ATHX Games", "Strength training", "Strength and conditioning", "Hybrid fitness"]

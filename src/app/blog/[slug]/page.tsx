@@ -1,4 +1,4 @@
-import { ArticleFaq, AuthorBox, KeyTakeaways, TableOfContents } from "@/app/_components/article-blocks";
+import { ArticleFaq, AuthorBox, AuthorByline, KeyTakeaways, TableOfContents } from "@/app/_components/article-blocks";
 import JsonLd from "@/app/_components/json-ld";
 import NewsletterForm from "@/app/_components/newsletter-form";
 import PostCard, { DateLabel } from "@/app/_components/post-card";
@@ -125,10 +125,15 @@ export default async function Article({ params }: Params) {
               <span>
                 {post.readingTime} {isEn ? "min read" : "min de lecture"}
               </span>
-              <span>
-                {isEn ? "By" : "Par"} {isSiteAuthor ? <Link href={href("/qui-suis-je")}>{authorName}</Link> : authorName}
-              </span>
+              {!isSiteAuthor && (
+                <span>
+                  {isEn ? "By" : "Par"} {authorName}
+                </span>
+              )}
             </div>
+            {isSiteAuthor && (
+              <AuthorByline about={about} updated={post.updated && post.updated !== post.date ? post.updated : undefined} />
+            )}
             {post.coverImage && (
               <Image
                 src={post.coverImage}
