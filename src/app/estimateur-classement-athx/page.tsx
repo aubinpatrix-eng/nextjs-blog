@@ -95,6 +95,7 @@ function HowItWorks({ links }: { links: Record<string, string> }) {
           At ATHX, the overall ranking is <strong>the sum of your places in the three scored zones</strong>. Finishing 20th
           in all three (60 points) beats finishing 1st in strength and 80th in endurance (81 points or more). The estimator
           places each of your scores among the real 2026 results, then adds up the places as the official leaderboard does.
+          More details in <Link href={links.ranking}>how the ATHX ranking is calculated</Link>.
         </p>
         <ul>
           <li>
@@ -123,6 +124,7 @@ function HowItWorks({ links }: { links: Record<string, string> }) {
         À l&apos;ATHX, le classement général est <strong>la somme de vos places dans les trois zones notées</strong>. Finir
         20ᵉ partout (60 points) vaut mieux que finir 1ᵉʳ en force et 80ᵉ en endurance (81 points ou plus). L&apos;estimateur
         place chacun de vos scores parmi les vrais résultats 2026, puis additionne les places comme le classement officiel.
+        Le détail dans <Link href={links.ranking}>comment est calculé le classement ATHX</Link>.
       </p>
       <ul>
         <li>
@@ -158,6 +160,7 @@ export default function RankEstimatorPage() {
     oneRm: href("/calculateur-1rm"),
     results: href("/scores-athx"),
     workouts: localPath("/workouts-athx-2027"),
+    ranking: localPath("/blog/calcul-classement-athx"),
   };
 
   return (

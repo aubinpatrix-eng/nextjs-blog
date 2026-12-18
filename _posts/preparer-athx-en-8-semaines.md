@@ -17,7 +17,7 @@ faq:
     answer: "Non. Augmenter brutalement le volume est le meilleur moyen de se blesser ou d'arriver épuisé. Gardez 4 à 5 séances par semaine et misez sur des séances spécifiques au format."
 ---
 
-Vous avez vu passer la date de l'ATHX un peu tard, ou la vie s'est mise en travers de votre préparation ? Pas de panique. Douze semaines, c'est l'idéal, mais **huit semaines suffisent** pour arriver prêt, à condition de faire des choix. Voici le plan.
+Vous avez vu passer la date de l'ATHX un peu tard, ou la vie s'est mise en travers de votre préparation ? Pas de panique. Douze semaines, c'est l'idéal, mais **huit semaines suffisent** pour arriver prêt, à condition de faire des choix. Pas sûr de la bonne durée pour vous ? Voir [combien de temps pour se préparer à l'ATHX](/blog/temps-preparation-athx). Voici le plan.
 
 ## Huit semaines : ce qui change
 
