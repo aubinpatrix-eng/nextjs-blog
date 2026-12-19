@@ -1,4 +1,5 @@
 import { ArticleFaq, AuthorBox, AuthorByline, KeyTakeaways, TableOfContents } from "@/app/_components/article-blocks";
+import Testimonials from "@/app/_components/testimonials";
 import JsonLd from "@/app/_components/json-ld";
 import NewsletterForm from "@/app/_components/newsletter-form";
 import PrCalculator from "@/app/_components/pr-calculator";
@@ -225,6 +226,8 @@ export default async function EventLanding({ event }: { event: AthxEvent }) {
           </div>
         </section>
       )}
+
+      <Testimonials />
 
       <section className="cta-section" id="cta">
         <div className="wrap">

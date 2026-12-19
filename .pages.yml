@@ -454,6 +454,40 @@ content:
       - { name: finalImage, label: Photo de fond de l'appel final, type: image }
       - { name: finalImageAlt, label: Texte alternatif de la photo (décrit l'image pour Google Images et l'accessibilité), type: string }
 
+  - name: testimonials
+    label: "Témoignages"
+    type: file
+    path: _data/testimonials.json
+    fields:
+      - { name: title, label: Titre de la section, type: string }
+      - name: items
+        label: "Témoignages (uniquement de vrais acheteurs, avec leur accord ; la section est masquée tant qu'elle est vide)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Prénom et initiale (ex. Julie M.)", type: string, required: true }
+          - { name: detail, label: "Précision (ex. ATHX Paris 2026, catégorie ATHX)", type: string }
+          - { name: result, label: "Résultat mis en avant (ex. +25 kg en Strength zone)", type: string }
+          - { name: quote, label: Témoignage, type: text, required: true }
+          - { name: photo, label: "Photo (facultative, carrée)", type: image }
+
+  - name: testimonials_en
+    label: "Témoignages (anglais)"
+    type: file
+    path: _data/en/testimonials.json
+    fields:
+      - { name: title, label: Titre de la section, type: string }
+      - name: items
+        label: "Témoignages (uniquement de vrais acheteurs, avec leur accord ; la section est masquée tant qu'elle est vide)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Prénom et initiale (ex. Julie M.)", type: string, required: true }
+          - { name: detail, label: "Précision (ex. ATHX Paris 2026, catégorie ATHX)", type: string }
+          - { name: result, label: "Résultat mis en avant (ex. +25 kg en Strength zone)", type: string }
+          - { name: quote, label: Témoignage, type: text, required: true }
+          - { name: photo, label: "Photo (facultative, carrée)", type: image }
+
   - name: about_en
     label: "Qui suis-je (anglais)"
     type: file

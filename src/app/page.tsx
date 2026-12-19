@@ -1,4 +1,5 @@
 import JsonLd from "@/app/_components/json-ld";
+import Testimonials from "@/app/_components/testimonials";
 import PostCard from "@/app/_components/post-card";
 import PrCalculator from "@/app/_components/pr-calculator";
 import Proof from "@/app/_components/proof";
@@ -299,6 +300,8 @@ export default function Index() {
           </div>
         </div>
       </section>
+
+      <Testimonials />
 
       <section className="cta-section" id="cta">
         <div className="wrap">

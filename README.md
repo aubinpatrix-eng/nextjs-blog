@@ -1,6 +1,6 @@
 # ATHX PREP — preparation-athx.fr
 
-Site de vente du programme de préparation ATHX (14,99 €) + blog, construit avec [Next.js](https://nextjs.org) et éditable depuis [Pages CMS](https://pagescms.org).
+Site de vente du programme de préparation ATHX (24,99 €) + blog, construit avec [Next.js](https://nextjs.org) et éditable depuis [Pages CMS](https://pagescms.org).
 
 ## Structure
 
@@ -19,7 +19,7 @@ SEO généré automatiquement : `sitemap.xml`, `robots.txt`, balises canonical e
 
 ## Mise en route
 
-1. **Paiement** — créez un [Payment Link Stripe](https://dashboard.stripe.com/payment-links) à 14,99 € :
+1. **Paiement** — créez un [Payment Link Stripe](https://dashboard.stripe.com/payment-links) à 24,99 € :
    - après le paiement, redirigez vers `https://preparation-athx.fr/merci` ;
    - ajoutez la case d'acceptation des CGV (renonciation au droit de rétractation pour un contenu numérique).
 
